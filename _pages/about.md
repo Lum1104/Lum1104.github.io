@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  MS ECE, Georgia Institute of Technology.
+  AI Agents & Open Source · M.S. ECE, Georgia Institute of Technology
 profile:
   align: right
   image: prof_pic.jpg
@@ -32,16 +32,58 @@ latest_posts:
   </a>
 </div>
 
-I received my **M.S. in ECE** from the **Georgia Institute of Technology**. My research broadly explores **AI agents and autonomous systems**, with a particular interest in building agents that can operate, learn, and collaborate over extended periods of time. My previous research spans multimodal large language models and multimodal understanding, including work on emotion recognition and reasoning. Alongside my research, I build open-source tools for developers and AI agents and am part of the **GitHub Maintainer Advisory Network**.
+I build **AI agents and intelligent systems** across software and physical hardware. I received my **M.S. in ECE** from the **Georgia Institute of Technology**, where my earlier work focused on multimodal large language models and emotion reasoning. I'm also an active open-source maintainer and a member of the **GitHub Maintainer Advisory Network**.
 
-My current research interests include:
+My current focus:
 
-1. **Agent–Harness Co-evolution & RSI**
+1. **Agent–Harness Co-evolution & Self-Improvement (RSI)**
 2. **Long-Horizon Agents, Memory & Continual Adaptation**
-3. **Agent–Hardware Integration & Embodied Systems**
+3. **Agent–Hardware Systems & Physical Interaction**
 
-I'm interested in making AI useful in everyday work, and I build open-source tools to put that into practice. I created **[Understand Anything](https://github.com/Lum1104/Understand-Anything)** <a href="https://github.com/Lum1104/Understand-Anything"><img src="https://img.shields.io/github/stars/Lum1104/Understand-Anything?style=social" alt="GitHub stars" style="vertical-align: middle; display: inline;"></a> to help people and AI agents make sense of complex codebases through static analysis, knowledge graphs, and LLM-based reasoning. I also develop **[dsh-browser](https://github.com/omdsh-dev/dsh-browser)** <a href="https://github.com/omdsh-dev/dsh-browser"><img src="https://img.shields.io/github/stars/omdsh-dev/dsh-browser?style=social" alt="GitHub stars" style="vertical-align: middle; display: inline;"></a>, which connects **DeepSeek Harness** to the browser so agents can help people complete tasks on the web, working within their existing tabs and login sessions.
+Selected open-source projects:
+
+<div class="about-projects">
+  <div class="about-project-card">
+    <div class="about-project-thumb">
+      <img src="{{ '/assets/img/understand_anything.jpg' | relative_url }}" alt="Understand Anything preview" loading="lazy" data-zoomable>
+    </div>
+    <div class="about-project-body">
+      <div class="about-project-header">
+        <a class="about-project-title" href="https://github.com/Lum1104/Understand-Anything">Understand Anything</a>
+        <a class="about-project-stars" href="https://github.com/Lum1104/Understand-Anything">
+          <img src="https://img.shields.io/github/stars/Lum1104/Understand-Anything?style=social" alt="GitHub stars">
+        </a>
+      </div>
+      <div class="about-project-highlights">
+        <span class="about-project-badge"><i class="fa-solid fa-fire" aria-hidden="true"></i> 5× #1 on GitHub Trending</span>
+      </div>
+      <p class="about-project-desc">
+        Helps people and AI agents make sense of complex codebases and knowledge bases through static analysis, interactive knowledge graphs, and multi-agent LLM reasoning.
+      </p>
+    </div>
+  </div>
+  <div class="about-project-card">
+    <div class="about-project-thumb">
+      <img src="{{ '/assets/img/dsh_browser.png' | relative_url }}" alt="dsh-browser preview" loading="lazy" data-zoomable>
+    </div>
+    <div class="about-project-body">
+      <div class="about-project-header">
+        <a class="about-project-title" href="https://github.com/omdsh-dev/dsh-browser">dsh-browser</a>
+        <a class="about-project-stars" href="https://github.com/omdsh-dev/dsh-browser">
+          <img src="https://img.shields.io/github/stars/omdsh-dev/dsh-browser?style=social" alt="GitHub stars">
+        </a>
+      </div>
+      <div class="about-project-highlights">
+        <span class="about-project-badge"><i class="fa-solid fa-award" aria-hidden="true"></i> DeepSeek Harness Best Plugins</span>
+        <span class="about-project-badge"><i class="fa-solid fa-coins" aria-hidden="true"></i> 3,000+ CNY DeepSeek API Token Funding</span>
+      </div>
+      <p class="about-project-desc">
+        Connects <strong>DeepSeek Harness</strong> directly to the browser so agents can read pages and complete web tasks within existing tabs and login sessions.
+      </p>
+    </div>
+  </div>
+</div>
 
 <div class="anim-pulse-border" style="margin-top: 1rem; padding: 0.8rem 1.2rem; border-left: 4px solid var(--global-theme-color); background: var(--global-theme-color-light, rgba(201, 162, 39, 0.08)); border-radius: 0 6px 6px 0;">
-  <i class="fa-solid fa-handshake" style="color: var(--global-theme-color); margin-right: 0.4rem;"></i><strong style="color: var(--global-theme-color);">Always happy to connect!</strong> Feel free to <a href="mailto:lin.yuxiang.contact@gmail.com"><strong>reach out</strong></a> if our interests overlap or if you'd like to chat about research, open source, or potential collaborations.
+  <i class="fa-solid fa-handshake" style="color: var(--global-theme-color); margin-right: 0.4rem;"></i><strong style="color: var(--global-theme-color);">Always happy to connect!</strong> Feel free to <a href="mailto:lin.yuxiang.contact@gmail.com"><strong>reach out</strong></a> if our interests overlap or if you'd like to chat about AI agents, open source, hardware, or potential collaborations.
 </div>

@@ -114,6 +114,131 @@ body.sticky-bottom-footer {
   }
 }
 
+.about-projects {
+  clear: both;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.about-project-card {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  padding: 0.9rem 1.05rem;
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(44, 36, 22, 0.06);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: rgba(var(--global-theme-color-rgb), 0.45);
+    box-shadow: 0 6px 20px rgba(44, 36, 22, 0.1);
+  }
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.about-project-thumb {
+  flex: 0 0 235px;
+  width: 235px;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 8.4;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--global-divider-color);
+    background-color: rgba(44, 36, 22, 0.04);
+  }
+
+  @media (max-width: 640px) {
+    flex: none;
+    width: 100%;
+  }
+}
+
+.about-project-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.about-project-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.about-project-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--global-text-color);
+  line-height: 1.3;
+
+  &:hover {
+    color: var(--global-theme-color);
+    text-decoration: none;
+  }
+}
+
+.about-project-stars {
+  display: inline-flex;
+  align-items: center;
+
+  img {
+    display: block;
+    width: auto;
+    height: 20px;
+  }
+}
+
+.about-project-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.about-project-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.14rem 0.6rem;
+  border-radius: 999px;
+  background-color: rgba(var(--global-theme-color-rgb), 0.12);
+  border: 1px solid rgba(var(--global-theme-color-rgb), 0.35);
+  color: var(--global-text-color);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.4;
+
+  i {
+    color: var(--global-theme-color);
+    font-size: 0.74rem;
+  }
+}
+
+.about-project-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: var(--global-text-color);
+}
+
 // Content layout uses Bootstrap's grid system with responsive columns
 // Main content flows naturally through container-mt-5 and Bootstrap grid classes
 // See _layouts/default.liquid and _includes/projects.liquid for examples
