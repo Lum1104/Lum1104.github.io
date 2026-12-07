@@ -45,7 +45,9 @@ Selected open-source projects:
 <div class="about-projects">
   <div class="about-project-card">
     <div class="about-project-thumb">
-      <img src="{{ '/assets/img/understand_anything.jpg' | relative_url }}" alt="Understand Anything preview" loading="lazy" data-zoomable>
+      <a href="https://github.com/Lum1104/Understand-Anything" tabindex="-1" aria-hidden="true">
+        <img src="{{ '/assets/img/understand_anything.webp' | relative_url }}" alt="Understand Anything preview" width="640" height="320" loading="eager" decoding="async">
+      </a>
     </div>
     <div class="about-project-body">
       <div class="about-project-header">
@@ -64,7 +66,9 @@ Selected open-source projects:
   </div>
   <div class="about-project-card">
     <div class="about-project-thumb">
-      <img src="{{ '/assets/img/dsh_browser.png' | relative_url }}" alt="dsh-browser preview" loading="lazy" data-zoomable>
+      <a href="https://github.com/omdsh-dev/dsh-browser" tabindex="-1" aria-hidden="true">
+        <img src="{{ '/assets/img/dsh_browser.webp' | relative_url }}" alt="dsh-browser preview" width="640" height="337" loading="eager" decoding="async">
+      </a>
     </div>
     <div class="about-project-body">
       <div class="about-project-header">
