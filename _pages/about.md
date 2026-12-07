@@ -36,12 +36,12 @@ I received my **M.S. in ECE** from the **Georgia Institute of Technology**. My r
 
 My current research interests include:
 
-1. **Agent–Harness Co-evolution, RSI & Agentic Systems**
-2. **General-Purpose & Long-Horizon AI Agents**
-3. **Persistent Memory, State, and Continual Adaptation**
+1. **Agent–Harness Co-evolution & RSI**
+2. **Long-Horizon Agents, Memory & Continual Adaptation**
+3. **Agent–Hardware Integration & Embodied Systems**
 
 I'm interested in making AI useful in everyday work, and I build open-source tools to put that into practice. I created **[Understand Anything](https://github.com/Lum1104/Understand-Anything)** <a href="https://github.com/Lum1104/Understand-Anything"><img src="https://img.shields.io/github/stars/Lum1104/Understand-Anything?style=social" alt="GitHub stars" style="vertical-align: middle; display: inline;"></a> to help people and AI agents make sense of complex codebases through static analysis, knowledge graphs, and LLM-based reasoning. I also develop **[dsh-browser](https://github.com/omdsh-dev/dsh-browser)** <a href="https://github.com/omdsh-dev/dsh-browser"><img src="https://img.shields.io/github/stars/omdsh-dev/dsh-browser?style=social" alt="GitHub stars" style="vertical-align: middle; display: inline;"></a>, which connects **DeepSeek Harness** to the browser so agents can help people complete tasks on the web, working within their existing tabs and login sessions.
 
 <div class="anim-pulse-border" style="margin-top: 1rem; padding: 0.8rem 1.2rem; border-left: 4px solid var(--global-theme-color); background: var(--global-theme-color-light, rgba(201, 162, 39, 0.08)); border-radius: 0 6px 6px 0;">
-  <i class="fa-solid fa-handshake" style="color: var(--global-theme-color); margin-right: 0.4rem;"></i><strong style="color: var(--global-theme-color);">I am currently looking for PhD opportunities in AI agents, autonomous systems, and related areas.</strong> If our research interests overlap, I would be very happy to <a href="mailto:lin.yuxiang.contact@gmail.com"><strong>connect</strong></a> and discuss potential research opportunities.
+  <i class="fa-solid fa-handshake" style="color: var(--global-theme-color); margin-right: 0.4rem;"></i><strong style="color: var(--global-theme-color);">Always happy to connect!</strong> Feel free to <a href="mailto:lin.yuxiang.contact@gmail.com"><strong>reach out</strong></a> if our interests overlap or if you'd like to chat about research, open source, or potential collaborations.
 </div>
