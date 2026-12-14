@@ -58,6 +58,7 @@ Selected open-source projects:
       </div>
       <div class="about-project-highlights">
         <span class="about-project-badge"><i class="fa-solid fa-fire" aria-hidden="true"></i> 5× #1 on GitHub Trending</span>
+        <span class="about-project-badge"><i class="fa-solid fa-award" aria-hidden="true"></i> OpenAI OSS Plan · 6 months of ChatGPT Pro ($200/month)</span>
       </div>
       <p class="about-project-desc">
         Helps people and AI agents make sense of complex codebases and knowledge bases through static analysis, interactive knowledge graphs, and multi-agent LLM reasoning.
