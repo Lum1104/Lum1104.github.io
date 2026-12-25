@@ -87,6 +87,24 @@ Selected open-source projects:
       </p>
     </div>
   </div>
+  <div class="about-project-card">
+    <div class="about-project-thumb">
+      <a href="https://github.com/Lum1104/video-to-skill" tabindex="-1" aria-hidden="true">
+        <img src="{{ '/assets/img/video_to_skill.png' | relative_url }}" alt="video-to-skill project overview" width="1920" height="1080" loading="lazy" decoding="async">
+      </a>
+    </div>
+    <div class="about-project-body">
+      <div class="about-project-header">
+        <a class="about-project-title" href="https://github.com/Lum1104/video-to-skill">video-to-skill</a>
+        <a class="about-project-stars" href="https://github.com/Lum1104/video-to-skill">
+          <img src="https://img.shields.io/github/stars/Lum1104/video-to-skill?style=social" alt="GitHub stars">
+        </a>
+      </div>
+      <p class="about-project-desc">
+        Turns videos, playlists, and courses into reusable <strong>Agent Skills</strong> for learning and real projects. Combines transcripts and visual evidence with timestamped sources, and helps agents learn software operations from tutorials.
+      </p>
+    </div>
+  </div>
 </div>
 
 <div class="anim-pulse-border" style="margin-top: 1rem; padding: 0.8rem 1.2rem; border-left: 4px solid var(--global-theme-color); background: var(--global-theme-color-light, rgba(201, 162, 39, 0.08)); border-radius: 0 6px 6px 0;">
