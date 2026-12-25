@@ -90,7 +90,7 @@ Selected open-source projects:
   <div class="about-project-card">
     <div class="about-project-thumb">
       <a href="https://github.com/Lum1104/video-to-skill" tabindex="-1" aria-hidden="true">
-        <img src="{{ '/assets/img/video_to_skill.png' | relative_url }}" alt="video-to-skill project overview" width="1920" height="1080" loading="lazy" decoding="async">
+        <img src="{{ '/assets/img/video_to_skill.png' | relative_url }}" alt="video-to-skill project overview" width="1774" height="887" loading="lazy" decoding="async">
       </a>
     </div>
     <div class="about-project-body">
